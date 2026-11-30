@@ -360,7 +360,18 @@
       "name": "Special Shaped Bags",
       "tag_style": "amber",
       "page": "special-shaped-bags.html",
-      "gallery": [],
+      "gallery": [
+        {
+          "image": "/assets/uploads/ss1-1-.png",
+          "title": "Diamond Shaped Stand-Up Pouches — Custom Die-Cut Packaging Bags",
+          "desc": "Diamond-shaped aluminum foil coffee bags with a one-way degassing valve and easy-tear zipper. Four colors and four capacities (100g–500g), with or without valve — made for freshly roasted beans, tea and snacks.\n",
+          "detail_images": [
+            "/assets/uploads/ss1-2-.png",
+            "/assets/uploads/ss1-3-.png"
+          ],
+          "content": "**Coffee Bags with Valve — Diamond Aluminum Foil Stand-Up Pouches with Easy-Tear Zipper**\n\n**Let Fresh Beans Breathe**\nFreshly roasted coffee releases CO₂ for days after roasting. The built-in one-way valve lets that gas escape without letting outside air in, so the bag stays flat instead of swelling — and the beans stay fresher for longer.\n\n**A Shape They'll Remember**\nThe diamond silhouette breaks the row of ordinary square bags on shelf. It's the kind of detail that makes a customer stop, pick up your bag and look twice at the label.\n\n**Open It, Close It, No Scissors**\nAn easy-tear zipper means customers can open the pack by hand and reseal it after each use. No hunting for scissors, no torn tops, no stale beans left in a half-open bag.\n\n**Foil That Does Its Job**\nMade from MOPP / VMPET / PE laminate at 28 silk thickness. The metallized foil layer shields the contents from moisture, oxygen and light — the three things roasted coffee and tea dislike most.\n\n**Pick Your Combination**\nFour colours — black, white, red and deep blue. Four capacities from 100g to 500g. Each size comes with or without the valve. Mix colours and sizes to match your range without waiting for a custom run.\n\n| Item        | Detail                                                    |\n| ----------- | --------------------------------------------------------- |\n| Bag style   | Diamond-shaped stand-up pouch with bottom gusset          |\n| Material    | MOPP / VMPET / PE foil laminate                           |\n| Thickness   | 28 silk (approx. 0.28 mm)                                 |\n| Closure     | Easy-tear zipper, resealable                              |\n| Valve       | One-way degassing valve; with-valve and no-valve versions |\n| Colours     | Black, White, Red, Deep Blue                              |\n| Capacities  | 100g / 150g / 250g / 500g                                 |\n| Size (100g) | 14.5 × (16 + 18.5) + 4 cm                                 |\n| Size (150g) | 16 × (17 + 20) + 4 cm                                     |\n| Size (250g) | 17.5 × (19.5 + 22.5) + 4.5 cm                             |\n| Size (500g) | 21.5 × (23.5 + 27) + 5 cm                                 |\n| Best for    | Coffee beans, ground coffee, tea, snacks                  |\n\n![](/assets/uploads/ss1x-1-.png)\n\n![](/assets/uploads/ss1x-2-.png)\n\n![](/assets/uploads/ss1x-3-.png)\n\n![](/assets/uploads/ss1x-4-.png)\n\n![](/assets/uploads/ss1x-5-.png)"
+        }
+      ],
       "icon": "shaped",
       "tag": "",
       "image": "/assets/uploads/1-1-.png",
