@@ -395,20 +395,65 @@
     });
   }
 
+  // 下拉菜单容器在 HTML 中已静态存在（absolute 定位、默认隐藏），这里只填充内容。
+  // 目的：避免 JS 在运行期新建/插入 DOM 造成导航条布局位移（CLS）。
+  function ensureDropdown(host, className) {
+    var parent = host.parentNode;
+    var menu = parent.querySelector(".nav-dropdown");
+    if (!menu) {
+      menu = document.createElement("div");
+      menu.className = "nav-dropdown" + (className ? " " + className : "");
+      parent.appendChild(menu);
+    }
+    return menu;
+  }
+
   function renderNavDropdown(products) {
     var host = document.querySelector("[data-nav-products]");
     if (!host || !products) return;
-    host.textContent = "Custom Products";
+    // 导航文字已在 HTML 中写死为 "Custom Products"，此处仅在为空时才赋值，避免改变宽度引发 CLS
+    if (!host.textContent.trim()) host.textContent = "Custom Products";
     if (!products.length) return;
     var cols = Math.min(3, Math.max(1, Math.ceil(products.length / 3)));
     var items = products.map(function (p) {
       return '<li><a href="' + esc(p.page || "products.html") + '">' + esc(p.name) + "</a></li>";
     }).join("");
-    host.parentNode.classList.add("has-dropdown");
-    var menu = document.createElement("div");
-    menu.className = "nav-dropdown";
+    var menu = ensureDropdown(host, "");
     menu.innerHTML = '<div class="nav-dropdown-inner" style="--dd-cols:' + cols + '"><ul>' + items + "</ul></div>";
-    host.parentNode.appendChild(menu);
+  }
+
+  // ---------- About Us ----------
+  function renderAbout(a) {
+    if (!a) return;
+    document.querySelectorAll("[data-bind-about]").forEach(function (el) {
+      var key = el.getAttribute("data-bind-about");
+      if (a[key] !== undefined) el.textContent = a[key];
+    });
+    var stats = document.querySelector("[data-about-stats]");
+    if (stats && a.about_stats && a.about_stats.length) {
+      stats.innerHTML = a.about_stats.map(function (s) {
+        return '<div class="about-stat"><strong>' + esc(s.value) + "</strong><span>" + esc(s.label) + "</span></div>";
+      }).join("");
+    }
+    var why = document.querySelector("[data-about-why]");
+    if (why && a.about_why && a.about_why.length) {
+      why.innerHTML = a.about_why.map(function (w) {
+        return '<div class="card"><div class="icon">' + esc(w.icon) + "</div><h3>" + esc(w.title) + "</h3><p>" + esc(w.text) + "</p></div>";
+      }).join("");
+    }
+    var steps = document.querySelector("[data-about-steps]");
+    if (steps && a.about_process && a.about_process.length) {
+      steps.innerHTML = a.about_process.map(function (s, i) {
+        return '<div class="about-step"><span class="about-step-n">' + (i + 1) + "</span><h3>" + esc(s.title) + "</h3><p>" + esc(s.text) + "</p></div>";
+      }).join("");
+    }
+    if (a.about_banner) {
+      var ph = document.querySelector(".page-hero");
+      if (ph) {
+        ph.style.backgroundImage = "url('" + esc(imgv(a.about_banner)) + "')";
+        ph.classList.add("page-hero-has-banner");
+      }
+    }
   }
 
   // ---------- 博客：分类映射 / 日期格式 / 列表 / 详情 ----------
@@ -485,11 +530,8 @@
       var href = c.slug === "all" ? "blog.html" : "blog.html?cat=" + encodeURIComponent(c.slug);
       return '<li><a href="' + href + '">' + esc(c.name) + "</a></li>";
     }).join("");
-    var menu = document.createElement("div");
-    menu.className = "nav-dropdown blog-nav-dropdown";
+    var menu = ensureDropdown(host, "blog-nav-dropdown");
     menu.innerHTML = '<div class="nav-dropdown-inner" style="--dd-cols:1"><ul>' + items + "</ul></div>";
-    host.parentNode.classList.add("nav-blog-parent");
-    host.parentNode.appendChild(menu);
   }
 
   function renderBlogPost(blog) {
@@ -554,6 +596,15 @@
     })
     .catch(function (e) {
       console.warn("SinoPouch data load skipped:", e.message);
+    });
+
+  // About 数据独立加载：即使 about.json 缺失或出错，也不影响主站其它内容
+  load("about")
+    .then(function (a) {
+      renderAbout(a);
+    })
+    .catch(function (e) {
+      console.warn("SinoPouch about load skipped:", e.message);
     });
 
   // 博客数据独立加载：即使 blog.json 缺失或出错，也不影响主站其它内容
