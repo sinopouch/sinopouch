@@ -1,0 +1,106 @@
+{
+  "products": [
+    {
+      "applications": "whole bean, ground coffee",
+      "banner_image": "/assets/uploads/图片处理需求-7-.png",
+      "name": "Coffee Bags",
+      "tag_style": "amber",
+      "page": "coffee-bags.html",
+      "gallery": [
+        {
+          "image": "/assets/uploads/c-1-.png",
+          "title": "Premium Flat-Bottom Side Gusset Coffee Bags",
+          "desc": "Flat-bottom side gusset coffee bags with triple-sealed gussets for stable standing and full-panel branding. Multi-layer kraft or matte PET/AL/PE with a one-way degassing valve and high-barrier liner to lock in aroma. Custom printing, lamination and embossing available.",
+          "detail_images": [
+            "/assets/uploads/c-2-.png",
+            "/assets/uploads/c-3-.png"
+          ],
+          "content": "**Built to Protect. Designed to Sell.**\n\nGive your coffee the packaging it deserves. Our flat-bottom side gusset bags pair strong multi-layer barriers with a clean, premium look — keeping whole bean and ground coffee fresh while making your brand stand out on shelf.\n\n**Smart Structure**\n\nTriple-sealed side gussets expand capacity and give the bag a stable, upright base. The flat bottom sits firmly on any shelf, and the front, back and gusset panels give you generous space for your logo and artwork.\n\n**Freshness You Can Trust**\n\nChoose natural kraft paper (Kraft/PET/PE) or matte-finish PET/AL/PE. A one-way degassing valve releases CO₂ without letting oxygen in, while the heat-sealable inner liner blocks oxygen, moisture, UV light and odors — locking in aroma from roastery to cup.\n\n**Made Yours**\n\nFinish it your way: eco-friendly printing, matte or gloss lamination, or embossing for a premium tactile feel. Low MOQ and fast sampling available — send us your artwork and we will help with the dieline.\n\n![](/assets/uploads/cx-1-.png)\n\n![](/assets/uploads/cx-2-.png)\n\n![](/assets/uploads/cx-3-.png)"
+        }
+      ],
+      "icon": "coffee",
+      "tag": "",
+      "image": "/assets/uploads/2.png",
+      "description": "Flat-bottom, side-gusset and stand-up coffee bags with one-way valve and resealable zip to keep beans fresh.",
+      "options": "valve, tin tie, zip"
+    },
+    {
+      "applications": "dried goods, supplements, food, coffee",
+      "banner_image": "/assets/uploads/图片处理需求-16-.png",
+      "name": "Mylar Bags",
+      "tag_style": "green",
+      "page": "mylar-bags.html",
+      "gallery": [],
+      "icon": "mylar",
+      "tag": "",
+      "image": "/assets/uploads/1-1.png",
+      "description": "High-barrier foil pouches that block light, moisture and odor. Child-resistant zippers available for compliant markets.",
+      "options": "CR zip, matte, window"
+    },
+    {
+      "applications": "dog food, cat food, treats",
+      "banner_image": "/assets/uploads/图片处理需求-18-.png",
+      "name": "Pet Food Bags",
+      "tag_style": "green",
+      "page": "pet-food-bags.html",
+      "gallery": [],
+      "icon": "pet",
+      "tag": "",
+      "image": "/assets/uploads/3-2-.png",
+      "description": "Large-format stand-up and flat-bottom bags with strong seals, handles and zippers — built for heavy contents and freshness.",
+      "options": "handle, zip, high barrier"
+    },
+    {
+      "applications": "bread, bakery, pastries",
+      "banner_image": "/assets/uploads/banner-6.png",
+      "name": "Bread Bags",
+      "tag_style": "amber",
+      "page": "bread-bags.html",
+      "gallery": [],
+      "icon": "bread",
+      "tag": "",
+      "image": "/assets/uploads/2-5-.png",
+      "description": "Bakery bags with clear windows and tin ties or zippers — keeps bread fresh while showing the product.",
+      "options": "window, tin tie, anti-mist film"
+    },
+    {
+      "applications": "beverages, sauces, purees, liquids",
+      "banner_image": "/assets/uploads/banner-7.png",
+      "name": "Spout Pouches",
+      "tag_style": "green",
+      "page": "spout-pouches.html",
+      "gallery": [],
+      "icon": "spout",
+      "tag": "",
+      "image": "/assets/uploads/1-1-s.png",
+      "description": "Stand-up pouches with a resealable spout and cap — lightweight, leak-proof and shatter-resistant for liquids.",
+      "options": "spout size, cap color"
+    },
+    {
+      "applications": "gifts, candy, promotional",
+      "banner_image": "/assets/uploads/banner-8.png",
+      "name": "Special Shaped Bags",
+      "tag_style": "amber",
+      "page": "special-shaped-bags.html",
+      "gallery": [],
+      "icon": "shaped",
+      "tag": "",
+      "image": "/assets/uploads/1-1-.png",
+      "description": "Die-cut pouches in custom shapes that stand out on shelf — rounded, arched, window-cut or brand-specific silhouettes.",
+      "options": "custom die-cut, window"
+    },
+    {
+      "applications": "snacks, food, coffee, supplements",
+      "banner_image": "/assets/uploads/banner-9.png",
+      "name": "Stand Up Pouches",
+      "tag_style": "green",
+      "page": "stand-up-pouches.html",
+      "gallery": [],
+      "icon": "standup",
+      "tag": "",
+      "image": "/assets/uploads/4-3-.png",
+      "description": "The classic doypack — stable base, resealable zip and optional window. The go-to format across almost every category.",
+      "options": "zip, window, tear notch"
+    }
+  ]
+}
