@@ -170,14 +170,14 @@ collections:
           - { label: "标题", name: "products_hero_title", widget: "string" }
           - { label: "副标题", name: "products_hero_lead", widget: "text" }
 
-          - label: "── OEM / Custom 定制页 ──"
+          - label: "── OEM / Custom 定制内容（显示在 About Us 页面）──"
             name: "oem_banner"
             widget: "image"
             required: false
-            hint: "第5条：定制页最上方海报。"
-          - { label: "标题", name: "oem_hero_title", widget: "string" }
-          - { label: "副标题", name: "oem_hero_lead", widget: "text" }
-          - label: "定制流程步骤（可增删）"
+            hint: "原定制页海报位，现已合并到 About Us；如需顶部海报请到『关于我们』里上传。"
+          - { label: "定制区标题", name: "oem_hero_title", widget: "string" }
+          - { label: "定制区副标题", name: "oem_hero_lead", widget: "text" }
+          - label: "定制流程步骤（可增删，显示在 About Us 的 HOW IT WORKS 区）"
             name: "oem_steps"
             widget: "list"
             summary: "{{fields.title}}"
