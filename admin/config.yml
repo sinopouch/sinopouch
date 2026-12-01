@@ -211,7 +211,56 @@ collections:
           - { label: "行动区文字", name: "cta_text", widget: "text" }
 
   # ----------------------------------------------------------
-  # 5. 博客文章（分类 + 文章，前台 blog.html 自动读取）
+  # 5. 关于我们（About Us 页面文案，前台 about.html 自动读取）
+  # ----------------------------------------------------------
+  - name: "about"
+    label: "关于我们"
+    description: "编辑 About Us 页面的文案、数据亮点、公司故事、合作流程。改完点右上角 Publish 发布。"
+    editor:
+      preview: false
+    files:
+      - name: "page"
+        label: "关于我们页面"
+        file: "data/about.json"
+        fields:
+          - { label: "顶部小标题（可不填）", name: "about_banner", widget: "image", required: false, hint: "可选：About 页顶部海报，留空则用纯色背景" }
+          - { label: "页面标题", name: "about_hero_title", widget: "string" }
+          - { label: "页面副标题", name: "about_hero_lead", widget: "text" }
+
+          - label: "── 公司故事 ──"
+            name: "about_story_eyebrow"
+            widget: "string"
+          - { label: "故事标题", name: "about_story_title", widget: "string" }
+          - { label: "故事第一段", name: "about_story_p1", widget: "text" }
+          - { label: "故事第二段", name: "about_story_p2", widget: "text" }
+
+          - label: "数据亮点（4 个，如 7 / 24h）"
+            name: "about_stats"
+            widget: "list"
+            summary: "{{fields.value}} {{fields.label}}"
+            fields:
+              - { label: "数字", name: "value", widget: "string", hint: "如 7、24h、15–25d" }
+              - { label: "说明", name: "label", widget: "string", hint: "如 Product Categories" }
+
+          - label: "为什么选择我们（可增删）"
+            name: "about_why"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "图标", name: "icon", widget: "string", hint: "可用符号如 ◉ ✓ ◈ ➜，留一个字符即可" }
+              - { label: "标题", name: "title", widget: "string" }
+              - { label: "说明", name: "text", widget: "text" }
+
+          - label: "合作流程步骤（可增删）"
+            name: "about_process"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "步骤标题", name: "title", widget: "string" }
+              - { label: "步骤说明", name: "text", widget: "text" }
+
+  # ----------------------------------------------------------
+  # 6. 博客文章（分类 + 文章，前台 blog.html 自动读取）
   # ----------------------------------------------------------
   - name: "blog"
     label: "博客文章"
