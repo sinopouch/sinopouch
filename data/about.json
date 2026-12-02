@@ -1,10 +1,10 @@
 {
   "about_banner": "",
   "about_hero_title": "About SinoPouch",
-  "about_hero_lead": "Flexible packaging built around your product — not the other way round. Based in Shenzhen and working directly with packaging factories, we help brands get custom pouches done right.",
+  "about_hero_lead": "Flexible packaging built around your product — not the other way round. Based in Shenzhen, we manufacture custom pouches in our own factory and help brands get packaging made right.",
   "about_story_eyebrow": "OUR STORY",
   "about_story_title": "Custom Packaging, Without the Runaround",
-  "about_story_p1": "SinoPouch is a flexible packaging supplier focused on one thing: pouches that fit your product and your brand. We work directly with packaging factories and take care of the details in between — material selection, artwork layout, sampling, production and shipping.",
+  "about_story_p1": "SinoPouch is a flexible packaging manufacturer focused on one thing: pouches that fit your product and your brand. From material selection and artwork layout to sampling, production and shipping, every step happens in our own factory.",
   "about_story_p2": "We started for a simple reason: growing brands shouldn't need a big procurement team to get packaging made to their own spec. You talk to one person, get straight answers, and see a sample before you commit to a production run. No smoke and mirrors — just packaging that arrives the way you designed it.",
   "about_stats": [
     { "value": "7", "label": "Product Categories" },
@@ -13,7 +13,7 @@
     { "value": "1-on-1", "label": "Dedicated Support" }
   ],
   "about_why": [
-    { "icon": "◉", "title": "One Point of Contact", "text": "Talk directly with us from first question to final shipment. No layers, no passing your brief between departments." },
+    { "icon": "◉", "title": "One Point of Contact", "text": "Talk directly with our factory team from first question to final shipment — the people who make your pouches are the people you talk to." },
     { "icon": "◇", "title": "Made to Your Spec", "text": "Size, film structure, print, closure and finish are built around your product — not picked from a catalogue." },
     { "icon": "◈", "title": "The Right Material", "text": "We recommend a film structure based on what you pack, how it ships and how long it sits on shelf." },
     { "icon": "✓", "title": "Samples Before Bulk", "text": "Hold the pouch, check the seal and see the print in person before you place a production order." },
