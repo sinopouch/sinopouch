@@ -1,28 +1,73 @@
 {
-  "about_banner": "",
   "about_hero_title": "About SinoPouch",
-  "about_hero_lead": "Flexible packaging built around your product — not the other way round. Based in Shenzhen, we manufacture custom pouches in our own factory and help brands get packaging made right.",
+  "about_stats": [
+    {
+      "value": "7",
+      "label": "Product Categories"
+    },
+    {
+      "value": "24h",
+      "label": "Quote Response"
+    },
+    {
+      "value": "15–25d",
+      "label": "Typical Production"
+    },
+    {
+      "value": "1-on-1",
+      "label": "Dedicated Support"
+    }
+  ],
   "about_story_eyebrow": "OUR STORY",
+  "about_hero_lead": "Flexible packaging built around your product — not the other way round. Based in Shenzhen, we manufacture custom pouches in our own factory and help brands get packaging made right.",
+  "about_why": [
+    {
+      "icon": "◉",
+      "title": "One Point of Contact",
+      "text": "Talk directly with our factory team from first question to final shipment — the people who make your pouches are the people you talk to."
+    },
+    {
+      "icon": "◇",
+      "title": "Made to Your Spec",
+      "text": "Size, film structure, print, closure and finish are built around your product — not picked from a catalogue."
+    },
+    {
+      "icon": "◈",
+      "title": "The Right Material",
+      "text": "We recommend a film structure based on what you pack, how it ships and how long it sits on shelf."
+    },
+    {
+      "icon": "✓",
+      "title": "Samples Before Bulk",
+      "text": "Hold the pouch, check the seal and see the print in person before you place a production order."
+    },
+    {
+      "icon": "▣",
+      "title": "Documents on Request",
+      "text": "Material test reports and factory certificates are shared when you need them for your market."
+    },
+    {
+      "icon": "➜",
+      "title": "Shipped Your Way",
+      "text": "FOB or CIF, to your port or door, with the paperwork handled."
+    }
+  ],
   "about_story_title": "Custom Packaging, Without the Runaround",
   "about_story_p1": "SinoPouch is a flexible packaging manufacturer focused on one thing: pouches that fit your product and your brand. From material selection and artwork layout to sampling, production and shipping, every step happens in our own factory.",
-  "about_story_p2": "We started for a simple reason: growing brands shouldn't need a big procurement team to get packaging made to their own spec. You talk to one person, get straight answers, and see a sample before you commit to a production run. No smoke and mirrors — just packaging that arrives the way you designed it.",
-  "about_stats": [
-    { "value": "7", "label": "Product Categories" },
-    { "value": "24h", "label": "Quote Response" },
-    { "value": "15–25d", "label": "Typical Production" },
-    { "value": "1-on-1", "label": "Dedicated Support" }
-  ],
-  "about_why": [
-    { "icon": "◉", "title": "One Point of Contact", "text": "Talk directly with our factory team from first question to final shipment — the people who make your pouches are the people you talk to." },
-    { "icon": "◇", "title": "Made to Your Spec", "text": "Size, film structure, print, closure and finish are built around your product — not picked from a catalogue." },
-    { "icon": "◈", "title": "The Right Material", "text": "We recommend a film structure based on what you pack, how it ships and how long it sits on shelf." },
-    { "icon": "✓", "title": "Samples Before Bulk", "text": "Hold the pouch, check the seal and see the print in person before you place a production order." },
-    { "icon": "▣", "title": "Documents on Request", "text": "Material test reports and factory certificates are shared when you need them for your market." },
-    { "icon": "➜", "title": "Shipped Your Way", "text": "FOB or CIF, to your port or door, with the paperwork handled." }
-  ],
   "about_process": [
-    { "title": "Tell Us Your Product", "text": "Share what you pack, the size or fill weight, and how you want it to look. We reply with questions and a quote within 24 hours." },
-    { "title": "We Build & Prove It", "text": "We recommend the structure, lay out your artwork, and send a digital proof followed by a physical sample for approval." },
-    { "title": "Approve & Ship", "text": "After sample approval and deposit, we run production with in-line checks and ship to your destination." }
-  ]
+    {
+      "title": "Tell Us Your Product",
+      "text": "Share what you pack, the size or fill weight, and how you want it to look. We reply with questions and a quote within 24 hours."
+    },
+    {
+      "title": "We Build & Prove It",
+      "text": "We recommend the structure, lay out your artwork, and send a digital proof followed by a physical sample for approval."
+    },
+    {
+      "title": "Approve & Ship",
+      "text": "After sample approval and deposit, we run production with in-line checks and ship to your destination."
+    }
+  ],
+  "about_banner": "/assets/uploads/工厂海报-1.png",
+  "about_story_p2": "We started for a simple reason: growing brands shouldn't need a big procurement team to get packaging made to their own spec. You talk to one person, get straight answers, and see a sample before you commit to a production run. No smoke and mirrors — just packaging that arrives the way you designed it."
 }
