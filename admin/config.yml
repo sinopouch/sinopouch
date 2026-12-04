@@ -223,7 +223,8 @@ collections:
         label: "关于我们页面"
         file: "data/about.json"
         fields:
-          - { label: "顶部小标题（可不填）", name: "about_banner", widget: "image", required: false, hint: "可选：About 页顶部海报，留空则用纯色背景" }
+          - { label: "顶部海报（页面顶部背景）", name: "about_banner", widget: "image", required: false, hint: "可选：About 页顶部背景图，留空则用纯色背景" }
+          - { label: "页面横幅海报（标题下方）", name: "about_mid_banner", widget: "image", required: false, hint: "替换原数据条位置。建议尺寸 2592×832 像素（宽幅横幅），留空则不显示" }
           - { label: "页面标题", name: "about_hero_title", widget: "string" }
           - { label: "页面副标题", name: "about_hero_lead", widget: "text" }
 
