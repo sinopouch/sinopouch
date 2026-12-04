@@ -598,6 +598,11 @@ body.modal-open { overflow: hidden; }
 }
 
 /* ===== About Us ===== */
+.hidden { display: none !important; }
+/* 中部海报：全宽铺满，无图时由 JS 加 .hidden 隐藏 */
+.about-poster { width: 100%; line-height: 0; background: var(--bg-soft); }
+.about-poster .container { max-width: none; padding: 0; }
+.about-poster img { display: block; width: 100%; height: auto; }
 .about-stats-wrap { background: var(--green-deep); padding: 0; }
 .about-stats { display: grid; grid-template-columns: repeat(4, 1fr); }
 .about-stat { padding: 30px 16px; text-align: center; color: #fff; border-right: 1px solid rgba(255,255,255,.16); }

@@ -454,6 +454,18 @@
         ph.classList.add("page-hero-has-banner");
       }
     }
+    // 中部海报：读取独立的 about_mid_banner 字段，无图则隐藏整块
+    var poster = document.querySelector("[data-about-poster]");
+    if (poster) {
+      var pimg = poster.querySelector("[data-bind-about-poster]");
+      if (a.about_mid_banner && pimg) {
+        pimg.src = imgv(a.about_mid_banner);
+        pimg.alt = a.about_hero_title || "SinoPouch";
+        poster.classList.remove("hidden");
+      } else {
+        poster.classList.add("hidden");
+      }
+    }
   }
 
   // ---------- 博客：分类映射 / 日期格式 / 列表 / 详情 ----------
