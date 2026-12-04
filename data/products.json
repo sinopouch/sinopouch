@@ -236,7 +236,7 @@
     },
     {
       "applications": "dog food, cat food, treats",
-      "banner_image": "/assets/uploads/pf6-1-.png",
+      "banner_image": "/assets/uploads/banner-宠物袋.png",
       "name": "Pet Food Bags",
       "tag_style": "green",
       "page": "pet-food-bags.html",
@@ -316,7 +316,7 @@
       ],
       "icon": "pet",
       "tag": "",
-      "image": "/assets/uploads/3-2-.png",
+      "image": "/assets/uploads/banner-宠物袋.png",
       "description": "Large-format stand-up and flat-bottom bags with strong seals, handles and zippers — built for heavy contents and freshness.",
       "options": "handle, zip, high barrier"
     },
