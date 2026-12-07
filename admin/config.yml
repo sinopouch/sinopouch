@@ -233,7 +233,12 @@ collections:
             fields:
               - { label: "区块标题", name: "title", widget: "string", hint: "如 Our Factory、Our Products" }
               - { label: "正文", name: "text", widget: "text", hint: "支持换行分段；**加粗**、- 列表 均可" }
-              - { label: "图片（可选）", name: "image", widget: "image", required: false, hint: "建议宽幅图，留空则该区块只显示文字" }
+              - label: "图片（可选，最多 6 张）"
+                name: "images"
+                widget: "list"
+                max: 6
+                field: { label: "图片", name: "image", widget: "image", required: false }
+                hint: "点添加图片，最多 6 张；按顺序显示。留空则该区块只显示文字"
 
   # ----------------------------------------------------------
   # 6. 博客文章（分类 + 文章，前台 blog.html 自动读取）
