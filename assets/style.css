@@ -644,20 +644,11 @@ body.modal-open { overflow: hidden; }
 .about-sec-copy ul, .about-sec-copy ol { color: var(--muted); font-size: 1.02rem; line-height: 1.8; margin: 0 0 16px; padding-left: 22px; }
 .about-sec-copy li { margin-bottom: 6px; }
 .about-sec-copy strong { color: var(--green-deep); }
-.about-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 32px; }
-.about-gallery-item { margin: 0; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--line); background: #fff; }
-.about-gallery-item img { display: block; width: 100%; height: 220px; object-fit: cover; }
-/* 1 张图：占满整行、按原比例完整显示 */
-.about-gallery:has(> .about-gallery-item:only-child) { grid-template-columns: 1fr; }
-.about-gallery:has(> .about-gallery-item:only-child) .about-gallery-item img { height: auto; max-height: 620px; object-fit: contain; background: var(--bg-soft); }
-/* 2 张图：两列、更高 */
-.about-gallery:has(> .about-gallery-item:nth-child(2):last-child) { grid-template-columns: repeat(2, 1fr); }
-.about-gallery:has(> .about-gallery-item:nth-child(2):last-child) .about-gallery-item img { height: 320px; }
-@media (max-width: 900px) { .about-gallery { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 560px) {
-  .about-gallery, .about-gallery:has(> .about-gallery-item:only-child), .about-gallery:has(> .about-gallery-item:nth-child(2):last-child) { grid-template-columns: 1fr; }
-  .about-gallery-item img, .about-gallery:has(> .about-gallery-item:nth-child(2):last-child) .about-gallery-item img { height: auto; max-height: 320px; object-fit: contain; }
-}
+/* 图库：统一竖排单列大图，每张占满宽度、按原比例完整显示 */
+.about-gallery { display: grid; grid-template-columns: 1fr; gap: 26px; margin-top: 32px; }
+.about-gallery-item { margin: 0; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--line); background: var(--bg-soft); }
+.about-gallery-item img { display: block; width: 100%; height: auto; max-height: 680px; object-fit: contain; }
+@media (max-width: 560px) { .about-gallery-item img { max-height: 420px; } }
 @media (max-width: 680px) {
   .about-sec { padding: 44px 0; }
   .about-sec-copy p, .about-sec-copy ul, .about-sec-copy ol { font-size: .98rem; }
