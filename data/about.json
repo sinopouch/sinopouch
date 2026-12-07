@@ -1,73 +1,36 @@
 {
   "about_hero_title": "About the SinoPouch",
-  "about_stats": [
-    {
-      "value": "7",
-      "label": "Product Categories"
-    },
-    {
-      "value": "24h",
-      "label": "Quote Response"
-    },
-    {
-      "value": "15–25d",
-      "label": "Typical Production"
-    },
-    {
-      "value": "1-on-1",
-      "label": "Dedicated Support"
-    }
-  ],
-  "about_story_eyebrow": "OUR STORY",
   "about_hero_lead": "Flexible packaging built around your product — not the other way round. Based in Shenzhen, we manufacture custom pouches in our own factory and help brands get packaging made right.",
-  "about_why": [
+  "about_sections": [
     {
-      "icon": "◉",
-      "title": "One Point of Contact",
-      "text": "Talk directly with our factory team from first question to final shipment — the people who make your pouches are the people you talk to."
+      "title": "Our Story",
+      "text": "SinoPouch is a flexible packaging manufacturer based in Shenzhen, China. We make custom pouches in our own factory — from material selection and artwork layout to sampling, production and shipping.\n\nYou talk directly to our factory team from the first question to the final shipment. No layers, no runaround — the people who make your pouches are the people you talk to.",
+      "image": ""
     },
     {
-      "icon": "◇",
-      "title": "Made to Your Spec",
-      "text": "Size, film structure, print, closure and finish are built around your product — not picked from a catalogue."
+      "title": "Our Factory",
+      "text": "Our own factory handles the full production process in-house, so we control quality at every step: film lamination, printing, bag-making and final inspection.\n\nBeing based in Shenzhen gives us convenient access to ports and shipping routes, and lets us work closely with clients on samples and custom orders.",
+      "image": ""
     },
     {
-      "icon": "◈",
-      "title": "The Right Material",
-      "text": "We recommend a film structure based on what you pack, how it ships and how long it sits on shelf."
+      "title": "Our Products",
+      "text": "We produce a wide range of flexible packaging formats for food, coffee, pet food and specialty products.\n\n- Stand-up pouches and doypacks\n- Coffee bags with valve and zipper\n- Mylar and aluminum foil bags\n- Spout pouches for liquids\n- Kraft paper and window bags\n- Special shaped and die-cut pouches\n\nSize, film structure, printing and finish are built around your product — not picked from a catalogue.",
+      "image": ""
     },
     {
-      "icon": "✓",
-      "title": "Samples Before Bulk",
-      "text": "Hold the pouch, check the seal and see the print in person before you place a production order."
+      "title": "Applications",
+      "text": "Our pouches are used across many product categories: coffee and tea, snacks and nuts, pet food and treats, liquid beverages and sauces, dried fruit, powders and specialty retail goods.\n\nTell us what you pack and we will recommend a film structure that fits your product, shelf life and filling process.",
+      "image": ""
     },
     {
-      "icon": "▣",
-      "title": "Documents on Request",
-      "text": "Material test reports and factory certificates are shared when you need them for your market."
+      "title": "Quality & Documentation",
+      "text": "We run in-line checks on printing, sealing and finished bags during production, and review each order before shipment.\n\nMaterial test reports and relevant factory documents are available on request. Tell us your product and destination market and we will share the paperwork that applies to your order.",
+      "image": ""
     },
     {
-      "icon": "➜",
-      "title": "Shipped Your Way",
-      "text": "FOB or CIF, to your port or door, with the paperwork handled."
+      "title": "Our Service",
+      "text": "We work one-to-one with every client — from the first inquiry and artwork layout to samples, production updates and delivery.\n\nSend us your product, target size and design ideas, and we will come back with options and a quote within 12 hours.",
+      "image": ""
     }
-  ],
-  "about_story_title": "Custom Packaging, Without the Runaround",
-  "about_story_p1": "SinoPouch is a flexible packaging manufacturer focused on one thing: pouches that fit your product and your brand. From material selection and artwork layout to sampling, production and shipping, every step happens in our own factory.",
-  "about_process": [
-    {
-      "title": "Tell Us Your Product",
-      "text": "Share what you pack, the size or fill weight, and how you want it to look. We reply with questions and a quote within 24 hours."
-    },
-    {
-      "title": "We Build & Prove It",
-      "text": "We recommend the structure, lay out your artwork, and send a digital proof followed by a physical sample for approval."
-    },
-    {
-      "title": "Approve & Ship",
-      "text": "After sample approval and deposit, we run production with in-line checks and ship to your destination."
-    }
-  ],
-  "about_banner": "/assets/uploads/工厂海报-2.png",
-  "about_story_p2": "We started for a simple reason: growing brands shouldn't need a big procurement team to get packaging made to their own spec. You talk to one person, get straight answers, and see a sample before you commit to a production run. No smoke and mirrors — just packaging that arrives the way you designed it."
+  ]
 }
