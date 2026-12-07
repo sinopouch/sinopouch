@@ -429,43 +429,25 @@
       var key = el.getAttribute("data-bind-about");
       if (a[key] !== undefined) el.textContent = a[key];
     });
-    var stats = document.querySelector("[data-about-stats]");
-    if (stats && a.about_stats && a.about_stats.length) {
-      stats.innerHTML = a.about_stats.map(function (s) {
-        return '<div class="about-stat"><strong>' + esc(s.value) + "</strong><span>" + esc(s.label) + "</span></div>";
-      }).join("");
-    }
-    var why = document.querySelector("[data-about-why]");
-    if (why && a.about_why && a.about_why.length) {
-      why.innerHTML = a.about_why.map(function (w) {
-        return '<div class="card"><div class="icon">' + esc(w.icon) + "</div><h3>" + esc(w.title) + "</h3><p>" + esc(w.text) + "</p></div>";
-      }).join("");
-    }
-    var steps = document.querySelector("[data-about-steps]");
-    if (steps && a.about_process && a.about_process.length) {
-      steps.innerHTML = a.about_process.map(function (s, i) {
-        return '<div class="about-step"><span class="about-step-n">' + (i + 1) + "</span><h3>" + esc(s.title) + "</h3><p>" + esc(s.text) + "</p></div>";
-      }).join("");
-    }
-    if (a.about_banner) {
-      var ph = document.querySelector(".page-hero");
-      if (ph) {
-        ph.style.backgroundImage = "url('" + esc(imgv(a.about_banner)) + "')";
-        ph.classList.add("page-hero-has-banner");
-      }
-    }
-    // 中部海报：读取独立的 about_mid_banner 字段，无图则隐藏整块
-    var poster = document.querySelector("[data-about-poster]");
-    if (poster) {
-      var pimg = poster.querySelector("[data-bind-about-poster]");
-      if (a.about_mid_banner && pimg) {
-        pimg.src = imgv(a.about_mid_banner);
-        pimg.alt = a.about_hero_title || "SinoPouch";
-        poster.classList.remove("hidden");
-      } else {
-        poster.classList.add("hidden");
-      }
-    }
+    // 顶部 hero 永远用纯色，不加载海报背景
+    var ph = document.querySelector(".page-hero");
+    if (ph) { ph.style.backgroundImage = ""; ph.classList.remove("page-hero-has-banner"); }
+    // 简洁区块：标题 + 文字(markdown) + 可选图片
+    var host = document.querySelector("[data-about-sections]");
+    if (!host) return;
+    var secs = a.about_sections;
+    if (!secs || !secs.length) { host.innerHTML = ""; return; }
+    host.innerHTML = secs.map(function (s, i) {
+      var soft = i % 2 === 1 ? " about-sec-soft" : "";
+      var img = s.image
+        ? '<figure class="about-sec-figure"><img src="' + esc(imgv(s.image)) + '" alt="' + esc(s.title || "SinoPouch") + '" loading="lazy"></figure>'
+        : "";
+      return '<section class="about-sec' + soft + '"><div class="container">' +
+        '<div class="about-sec-inner">' +
+        '<div class="about-sec-copy"><h2>' + esc(s.title || "") + "</h2>" + md(s.text || "") + "</div>" +
+        img +
+        "</div></div></section>";
+    }).join("");
   }
 
   // ---------- 博客：分类映射 / 日期格式 / 列表 / 详情 ----------

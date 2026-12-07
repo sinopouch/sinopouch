@@ -630,3 +630,22 @@ body.modal-open { overflow: hidden; }
 .about-step p { color: var(--muted); font-size: .92rem; line-height: 1.65; }
 @media (max-width: 900px) { .about-stats { grid-template-columns: repeat(2, 1fr); } .about-stat:nth-child(2) { border-right: 0; } .about-stat:nth-child(-n+2) { border-bottom: 1px solid rgba(255,255,255,.16); } .about-steps { grid-template-columns: 1fr; gap: 28px; } }
 @media (max-width: 680px) { .about-story { grid-template-columns: 1fr; gap: 28px; } .about-story .split-art svg { max-width: 260px; } }
+
+/* ===== About Us — simple sections layout (2026-12-07) ===== */
+.about-simple-hero { padding: 48px 0; }
+.about-simple-hero h1 { margin-bottom: 8px; }
+.about-sec { padding: 60px 0; }
+.about-sec-soft { background: var(--bg-soft); }
+.about-sec-inner { max-width: 860px; margin: 0 auto; }
+.about-sec-copy h2 { font-size: clamp(1.5rem,2.8vw,2rem); color: var(--green-deep); margin: 0 0 18px; line-height: 1.2; }
+.about-sec-copy p { color: var(--muted); font-size: 1.02rem; line-height: 1.8; margin: 0 0 16px; }
+.about-sec-copy p:last-child { margin-bottom: 0; }
+.about-sec-copy ul, .about-sec-copy ol { color: var(--muted); font-size: 1.02rem; line-height: 1.8; margin: 0 0 16px; padding-left: 22px; }
+.about-sec-copy li { margin-bottom: 6px; }
+.about-sec-copy strong { color: var(--green-deep); }
+.about-sec-figure { margin: 30px 0 0; }
+.about-sec-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }
+@media (max-width: 680px) {
+  .about-sec { padding: 44px 0; }
+  .about-sec-copy p, .about-sec-copy ul, .about-sec-copy ol { font-size: .98rem; }
+}
