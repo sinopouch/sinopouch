@@ -632,8 +632,9 @@ body.modal-open { overflow: hidden; }
 @media (max-width: 680px) { .about-story { grid-template-columns: 1fr; gap: 28px; } .about-story .split-art svg { max-width: 260px; } }
 
 /* ===== About Us — simple sections layout (2026-12-07) ===== */
-.about-simple-hero { padding: 48px 0; }
-.about-simple-hero h1 { margin-bottom: 8px; }
+.about-crumb-bar { padding: 18px 0; border-bottom: 1px solid var(--line); background: var(--bg-soft); }
+.about-crumb-bar .crumb { margin: 0; color: var(--muted); }
+.about-crumb-bar .crumb a { color: var(--green-deep); }
 .about-sec { padding: 60px 0; }
 .about-sec-soft { background: var(--bg-soft); }
 .about-sec-inner { max-width: 860px; margin: 0 auto; }
@@ -643,8 +644,11 @@ body.modal-open { overflow: hidden; }
 .about-sec-copy ul, .about-sec-copy ol { color: var(--muted); font-size: 1.02rem; line-height: 1.8; margin: 0 0 16px; padding-left: 22px; }
 .about-sec-copy li { margin-bottom: 6px; }
 .about-sec-copy strong { color: var(--green-deep); }
-.about-sec-figure { margin: 30px 0 0; }
-.about-sec-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }
+.about-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 32px; }
+.about-gallery-item { margin: 0; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--line); background: #fff; }
+.about-gallery-item img { display: block; width: 100%; height: 220px; object-fit: cover; }
+@media (max-width: 900px) { .about-gallery { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .about-gallery { grid-template-columns: 1fr; } .about-gallery-item img { height: 200px; } }
 @media (max-width: 680px) {
   .about-sec { padding: 44px 0; }
   .about-sec-copy p, .about-sec-copy ul, .about-sec-copy ol { font-size: .98rem; }

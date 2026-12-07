@@ -429,23 +429,27 @@
       var key = el.getAttribute("data-bind-about");
       if (a[key] !== undefined) el.textContent = a[key];
     });
-    // 顶部 hero 永远用纯色，不加载海报背景
-    var ph = document.querySelector(".page-hero");
-    if (ph) { ph.style.backgroundImage = ""; ph.classList.remove("page-hero-has-banner"); }
-    // 简洁区块：标题 + 文字(markdown) + 可选图片
+    // 简洁区块：标题 + 文字(markdown) + 图片列表(最多 6 张)
     var host = document.querySelector("[data-about-sections]");
     if (!host) return;
     var secs = a.about_sections;
     if (!secs || !secs.length) { host.innerHTML = ""; return; }
     host.innerHTML = secs.map(function (s, i) {
       var soft = i % 2 === 1 ? " about-sec-soft" : "";
-      var img = s.image
-        ? '<figure class="about-sec-figure"><img src="' + esc(imgv(s.image)) + '" alt="' + esc(s.title || "SinoPouch") + '" loading="lazy"></figure>'
-        : "";
+      var gallery = "";
+      var imgs = s.images;
+      if (!imgs && s.image) imgs = [s.image]; // 兼容旧的单图字段
+      if (imgs && imgs.length) {
+        var cards = imgs.slice(0, 6).map(function (src, n) {
+          if (!src) return "";
+          return '<figure class="about-gallery-item"><img src="' + esc(imgv(src)) + '" alt="' + esc((s.title || "SinoPouch") + " " + (n + 1)) + '" loading="lazy"></figure>';
+        }).join("");
+        gallery = '<div class="about-gallery">' + cards + "</div>";
+      }
       return '<section class="about-sec' + soft + '"><div class="container">' +
         '<div class="about-sec-inner">' +
         '<div class="about-sec-copy"><h2>' + esc(s.title || "") + "</h2>" + md(s.text || "") + "</div>" +
-        img +
+        gallery +
         "</div></div></section>";
     }).join("");
   }
