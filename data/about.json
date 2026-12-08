@@ -28,7 +28,7 @@
       "title": "Applications",
       "text": "Our pouches are used across many product categories: coffee and tea, snacks and nuts, pet food and treats, liquid beverages and sauces, dried fruit, powders and specialty retail goods.\n\nTell us what you pack and we will recommend a film structure that fits your product, shelf life and filling process.",
       "images": [
-        "/assets/uploads/应用-1.png"
+        "/assets/uploads/应用-2.png"
       ]
     },
     {
@@ -41,7 +41,9 @@
     {
       "title": "Our Service",
       "text": "We work one-to-one with every client — from the first inquiry and artwork layout to samples, production updates and delivery.\n\nSend us your product, target size and design ideas, and we will come back with options and a quote within 12 hours.",
-      "images": []
+      "images": [
+        "/assets/uploads/our-service.png"
+      ]
     }
   ]
 }
